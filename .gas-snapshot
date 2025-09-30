@@ -1,0 +1,8 @@
+FundMeTest:testFundFailsWithoutEnoughETH() (gas: 25233)
+FundMeTest:testMinimumDollarIsFive() (gas: 5870)
+FundMeTest:testOnlyOnwerCanWithdraw() (gas: 104641)
+FundMeTest:testOwnerIsMsgSender() (gas: 950760)
+FundMeTest:testPriceFeedVersionIsAccurate() (gas: 11349)
+FundMeTest:testWithdrawFromMultipleFunders() (gas: 566581)
+FundMeTest:testWithdrawFromMultipleFundersCheaper() (gas: 565235)
+FundMeTest:testWithdrawWithASingleFunder() (gas: 89289)
